@@ -190,7 +190,3 @@ Pour ajouter un outil :
 3. Déclarer l'outil dans `server.py`, avec une docstring claire et un `Field` par paramètre.
 4. Ajouter la réponse au faux site et écrire les tests.
 5. L'essayer sur le vrai Moodle par stdio, puis reconnecter le serveur avec `/mcp`.
-
-## Crédits
-
-Réalisé avec l'aide de Claude Code, l'assistant de programmation d'Anthropic.
